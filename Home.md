@@ -1,6 +1,6 @@
 Welcome to the cc-repo wiki!
 
-#Node in Africa and NodeJS Africa Community/Organization
+# Node in Africa and NodeJS Africa Community/Organization
 
 We are extremely glad that after much issues have been opened in the last months on NodeJS/community-committee repo towards having a Node in Africa (NodeJS Africa), it was finally approved and supports and thumbs was given for the effort put in to make this a success. 
 
